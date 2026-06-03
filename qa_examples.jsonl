@@ -1,0 +1,20 @@
+{"text": "Question: What is RAG? Answer: RAG stands for Retrieval-Augmented Generation. It retrieves relevant text chunks from a knowledge base and injects them into the prompt before generation."}
+{"text": "Question: What is a vector embedding? Answer: A vector embedding is a dense list of numbers that represents the meaning of a piece of text. Similar texts produce vectors that are close together."}
+{"text": "Question: What is cosine similarity? Answer: Cosine similarity measures the angle between two vectors. A score of 1.0 means identical direction, 0.0 means unrelated, and -1.0 means opposite."}
+{"text": "Question: What is fine-tuning? Answer: Fine-tuning takes a pre-trained model and continues training it on a smaller task-specific dataset so it adapts to a new domain or format."}
+{"text": "Question: What is a transformer? Answer: A transformer is a neural network that uses self-attention to relate all tokens in a sequence to each other simultaneously."}
+{"text": "Question: What is self-attention? Answer: Self-attention lets each token in a sequence look at all other tokens to decide which ones are most relevant when producing an output."}
+{"text": "Question: What is a tokenizer? Answer: A tokenizer converts raw text into integer IDs that a model can process. Each integer maps to a subword in the model vocabulary."}
+{"text": "Question: What is a vector database? Answer: A vector database stores embedding vectors and supports fast approximate nearest-neighbor search to find the most similar vectors to a query."}
+{"text": "Question: What is FAISS? Answer: FAISS is a library by Meta for efficient similarity search over large collections of vectors using indexing structures for fast lookups."}
+{"text": "Question: What is a language model? Answer: A language model is trained to predict the next token in a sequence. It learns patterns from large text corpora and can generate coherent text."}
+{"text": "Question: What is a prompt? Answer: A prompt is the input text given to a language model. The model generates tokens that continue from the prompt based on what it learned during training."}
+{"text": "Question: What is chunking in RAG? Answer: Chunking splits documents into smaller pieces, typically 200 to 500 tokens, so each chunk fits in the context window and covers one idea."}
+{"text": "Question: What is semantic search? Answer: Semantic search finds documents by meaning rather than keyword overlap. It embeds the query and compares it to stored embeddings using cosine similarity."}
+{"text": "Question: What is a pre-trained model? Answer: A pre-trained model has already been trained on a large dataset and has learned general language patterns. Fine-tuning adapts it to a specific task."}
+{"text": "Question: What is the attention mask? Answer: The attention mask is a binary array that tells the model which tokens to attend to and which to ignore, typically to mask out padding tokens."}
+{"text": "Question: What is a data collator? Answer: A data collator batches individual examples and pads them to the same length so they can be processed together efficiently."}
+{"text": "Question: What is perplexity? Answer: Perplexity measures how well a language model predicts a text sample. Lower perplexity means the model is less surprised by the text."}
+{"text": "Question: What is the difference between GPT and BERT? Answer: GPT is a decoder trained to predict the next token, suited for generation. BERT is an encoder trained with masked tokens, suited for classification."}
+{"text": "Question: What is hallucination in LLMs? Answer: Hallucination is when a model generates text that sounds confident but is factually wrong. RAG reduces this by grounding the model with retrieved context."}
+{"text": "Question: What is context length? Answer: Context length is the maximum number of tokens a model can process at once. Inputs longer than this limit must be truncated or chunked."}
